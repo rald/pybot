@@ -1,15 +1,2 @@
-autocommand==2.2.2
 irc==20.5.0
-jaraco.collections==5.2.1
-jaraco.context==6.0.1
-jaraco.functools==4.2.1
-jaraco.logging==3.4.0
-jaraco.stream==3.0.4
-jaraco.text==4.0.0
-more-itertools==10.7.0
-python-dateutil==2.9.0.post0
-pytz==2025.2
 rivescript==1.15.0
-setuptools==80.9.0
-six==1.17.0
-tempora==5.8.1

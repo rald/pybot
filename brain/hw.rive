@@ -1,9 +1,25 @@
 ! version = 2.0
 
+> object bmi python
+kg,cm=args
+kg=float(kg)
+cm=float(cm)
+m=cm/100
+bmi=kg/m**2
+res=None
+if bmi < 18.5:
+	res="Underweight"
+elif bmi < 25:
+	res="Normal weight"
+elif bmi < 30:
+	res="Overweight"
+else:
+	res="Obese"
+return f"BMI: {bmi:.2f} Interpretation: {res}"
+< object
+
 + *
 - Sorry, I don't understand that. Can you try rephrasing?
 
-+ hello bot
-- Hello, human!
-
-
++ bmi #kg #cm
+- <call>bmi <star1> <star2></call>.
